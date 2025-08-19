@@ -1,5 +1,10 @@
 # 💫 About Me:
-Hi, I’m Shahnawaz Ali 👋<br><br>🌱 I’m currently learning JAVASCRIPT <br><br>💻 I love working with [languages, frameworks, or tools]<br><br>📫 How to reach me: shahnawazali20@outlook.com<br><br>⚡ Fun fact: [something unique about you]
+Hi, I’m Shahnawaz Ali, a first-year student passionate about technology and programming.
+
+🌱 I’m currently learning C, Python, and Web Development.
+💡 I’m excited to explore open-source projects and improve my coding skills.
+📚 I believe in learning step by step and sharing my progress along the way.
+🎯 My goal is to become a skilled developer and contribute to meaningful projects.
 
 
 ## 🌐 Socials:
